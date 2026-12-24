@@ -1,0 +1,12 @@
+.runtime/
+.deps/
+models/
+sample/
+coco*/
+*.zip
+*.sqlite*
+__pycache__/
+.venv/
+.preview/
+*.html
+run.cmd

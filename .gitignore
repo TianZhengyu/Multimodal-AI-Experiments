@@ -1,0 +1,15 @@
+__MACOSX/
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+*.zip
+.venv/
+.env
+*.sqlite*
+/Experiment1/Experiment1_Image/
+/Experiment1/clip_candidates.json
+/sample/
+/coco128/
+/papers.html
+/images.html
